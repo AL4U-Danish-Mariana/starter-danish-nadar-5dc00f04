@@ -1,0 +1,148 @@
+{
+  "name": "Danish Nadar",
+  "email": "danish.t.nadar@gmail.com",
+  "headline": "AI Engineer & Autonomous Vehicle Expert",
+  "tagline": "Transforming Real-Time Robotics and Automotive Systems with AI and Sensor Fusion",
+  "summary": "AI Engineer with expertise in sensor fusion, vehicle perception, and ML-driven autonomy for real-time robotics and automotive systems. Proficient in C++, Python, and various AI/ML frameworks.",
+  "colors": {
+    "color1": "#CE0909",
+    "color2": "#3477FE"
+  },
+  "metrics": [
+    {
+      "value": "40x acceleration in DNS security analysis",
+      "label": "Automated SPF, DKIM, and DMARC validation"
+    },
+    {
+      "value": "36-hour development of assistive robotics prototype",
+      "label": "OBSERV-E - StarkHacks Hackathon Winner"
+    },
+    {
+      "value": "Rapid prototyping and agile iteration for startup success",
+      "label": "Machine Learning Engineer - Grupo Eloria"
+    },
+    {
+      "value": "40% improvement in lane centering control",
+      "label": "Sensor Fusion / Driver Monitoring System / Lateral Controls Engineer - EcoCAR EV Challenge"
+    }
+  ],
+  "skills": [
+    "C++",
+    "Python",
+    "Linux",
+    "Shell Scripting",
+    "Git/GitHub",
+    "Docker",
+    "SQL",
+    "Java",
+    "MATLAB",
+    "REST APIs",
+    "JSON",
+    "Sensor fusion",
+    "vehicle perception",
+    "driver monitoring",
+    "lateral controls",
+    "CAV systems",
+    "RTMaps",
+    "Simulink",
+    "CAN signal workflows",
+    "real-time systems",
+    "embedded-system constraints",
+    "testing/validation",
+    "requirements engineering",
+    "localization/SLAM fundamentals",
+    "PyTorch",
+    "TensorFlow",
+    "Scikit-Learn",
+    "Keras",
+    "NumPy",
+    "Pandas",
+    "computer vision",
+    "vision-language models",
+    "NLP",
+    "semantic search",
+    "ranking systems",
+    "Hugging Face",
+    "model evaluation",
+    "Claude",
+    "ChatGPT",
+    "Groq",
+    "Ollama",
+    "GitHub Copilot",
+    "Cursor",
+    "prompt/context engineering",
+    "AI prototyping",
+    "cross-functional collaboration",
+    "technical communication",
+    "ambiguity and stakeholder management"
+  ],
+  "languages": [],
+  "experience": [
+    {
+      "company": "EcoCAR EV Challenge",
+      "dates": "Sensor Fusion / Driver Monitoring System / Lateral Controls Engineer",
+      "roles": [
+        {
+          "title": "Sensor Fusion / Driver Monitoring System / Lateral Controls Engineer",
+          "bullets": [
+            "Engineered C++/RTMaps and Simulink logic for sensor fusion, driver monitoring, and lateral-control features.",
+            "Developed perception-informed logic for lead-vehicle detection, lane behavior, and vehicle response.",
+            "Supported Lane Centering Control by mapping perception and vehicle signals into controller logic.",
+            "Wrote requirements, test cases, verification workflows, and coverage scripts for Connected Automated Vehicle subsystems."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Grupo Eloria",
+      "dates": "Machine Learning Engineer",
+      "roles": [
+        {
+          "title": "Machine Learning Engineer",
+          "bullets": [
+            "Built a startup through rapid prototyping, agile iteration, and feedback-based development.",
+            "Evaluated scalable AI product architecture across AWS concepts, backend services, and data-flow feasibility.",
+            "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+            "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Technology Transition Paradigm (TTP)",
+      "dates": "Software Automation Engineer",
+      "roles": [
+        {
+          "title": "Software Automation Engineer",
+          "bullets": [
+            "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+            "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+            "Integrated a dark web monitoring API by learning documentation, implementing logic, and adding breach-intelligence data.",
+            "Reported progress to technical and executive stakeholders while translating security needs into automation tools."
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    "B.S. & M.A.S., Artificial Intelligence, Illinois Institute of Technology, Chicago, IL, MAY 2027",
+    "A.A.S., Cloud Computing & Network Tech, Montgomery College, Germantown, MD, APR 2023"
+  ],
+  "affiliations": [],
+  "site_purpose": {
+    "key": "student",
+    "label": "Student / internship portfolio"
+  },
+  "phone": "",
+  "location": "",
+  "privacy_exclusions": [
+    "phone",
+    "location"
+  ],
+  "privacy_notes": "Make this a student portfolio site that stands out to users with an autonomous vehicle theme. It should highlight my EcoCAR work.",
+  "extraction_quality": {
+    "extractor": "primary",
+    "reviewer_confidence": 0.98,
+    "reviewer_issues": []
+  }
+}
